@@ -1,0 +1,17 @@
+.DS_Store
+Thumbs.db
+Desktop.ini
+__pycache__/
+.preview/
+node_modules/
+*.log
+
+# Local paper manuscripts are not part of the published homepage.
+/paper/
+
+# Unused images from the original reference homepage.
+/assets/publications/abseval.jpg
+/assets/publications/brep.jpg
+/assets/publications/mem_pic.png
+/assets/publications/rmlr.png
+/assets/publications/zhujiu.jpg
